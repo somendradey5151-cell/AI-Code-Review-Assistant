@@ -1,0 +1,39 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+instance/
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Deployment
+.vercel/
+
+# IDE and editor
+.vscode/
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Runtime-generated files
+uploads/
+reports/
